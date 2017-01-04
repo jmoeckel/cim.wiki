@@ -2,8 +2,8 @@
 
 * download the latest version of Jenkins from [https://jenkins.io/](https://jenkins.io/). Use the 'LTS Release' option and download it as a .war file
 * open a command prompt and navigate to the location, where the file has been stored. Usually this would be ``C:\Users\[user]\Downloads``
-* start the installation with: java -jar jenkins.war [images/instal_start_installation.JPG]
-* if successful, the finished installation process would look like this [images/instal_finished_installation.JPG]
+* start the installation with: java -jar jenkins.war ![command line](./images/instal_start_installation.jpg)
+* if successful, the finished installation process would look like this ![command line](./images/instal_finished_installation.JPG)
 * open a browser of your choice and go to "localhost:8080". This will open the initial Jenkins view.[images/instal_jenkins_initial_view.JPG]
 * Jenkins requests an initial password and tells you, where to find the file, which contains it. You can insert it by copy and paste.
 * after the password has been verified, Jenkins wants to know, which set of plugins you want to install. You can choose between a predefined setting or make choices by your own. Chosen packages will be installed right away, so be sure to have a working internet connection [images/instal_choosing_packages.JPG]. This process might take some time. 
