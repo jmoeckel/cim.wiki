@@ -42,7 +42,7 @@ Go to ``Manage Jenkins -> Manage Plugins`` and choose ``Available``.
 
 This will display all available (free) plugins for Jenkins. Again - depending on your purposes, you should spend some time here, especially given that the internal search machine is not very user-friendly. For a start, we will use only one plugin - a python interpreter:
 
-* ShiningPanda Pugin
+### ShiningPanda Pugin
 There are several Python-Plugins for Jenkins. This one will let you use virtualenv. Use the filter in the upper right corner to single out the ShiningPanda Plugin. Enable the checkbox and install this plugin with the option of restarting Jenkins. ![](./images/instal_shining_panda.jpg)
 
 After installing, switch to ``Manage Jenkins -> Global Tool Configuration``. Now, you can set-up several python environments. ![](./images/instal_global_tool3.jpg)
