@@ -50,6 +50,8 @@ After installing, switch to ``Manage Jenkins -> Global Tool Configuration``. Now
 Here you can set up different python environments. For this tutorial, we have applied a Python 2.7 and a Python 3.5 environment and named them accordingly. 
 ![](./images/instal_python_env.jpg)
 
+Ok, so far we have installed Jenkins and did some basic configurations. This will do for this chapter. Next big step is to set-up our first actual job.
+
 
 
 
