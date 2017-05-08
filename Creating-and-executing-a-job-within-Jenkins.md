@@ -2,7 +2,7 @@ This section will guide you through the main steps on creating a simple job with
 
 First part of this section will demonstrate how to set-up such a job. Second part will show, how to actual execute the wanted functionality. 
 
-## Creation
+## Creating
 As this will be our first job, the dashboard only contains the possibility to create a new job.  We will follow this suggestion. At first, we have to chose a name for our job and its type. In this case, we chose the name ``dymola_checkModel`` and the type ``Freestyle project``. Other project types offers different types of possibilites and depending on your usecase might be a better choice, but as a start, ``Freestyle projects`` provides everything we need for the first simple job. Using the ``OK`` button will actually create the job. 
 ![](./images/job_enter_name.jpg)
 
@@ -32,7 +32,7 @@ Using the dropdown-menu, we have the possibilities to add one (or more) build st
 ### Post-build Actions
 Here, we could choose actions, that should be executed, after the build as been finished, e.g. sending a mail notification with results. For the moment, we skip this part and finish the configuration by saving our settings.
 
-##Building
+## Executing 
 After saving the configurations, Jenkins wil return to the dashboard. Now, if we do not want to wait till next morning, we can start our job manually with ``Build Now``. A small ``Build History`` will show up, where from now on, all recent builds will be listed. As our test library contains faulty models, the build will finish with a red ball - which indicates, that something did not work out. Note, that `red` not only indicates, that the job not succedded in terms, that your tests failed, but also when the job itself failed, say in this case, if the file has not been found.  
 
 ![](./images/job_build.jpg)
