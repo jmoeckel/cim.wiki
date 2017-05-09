@@ -3,7 +3,7 @@ This section will guide you through the main steps on creating a simple job with
 First part of this section will demonstrate how to set-up such a job. Second part will show, how to actual execute the wanted functionality. 
 
 ## Creating
-As this will be our first job, the dashboard only contains the possibility to create a new job.  We will follow this suggestion. At first, we have to chose a name for our job and its type. In this case, we chose the name ``dymola_checkModel`` and the type ``Freestyle project``. Other project types offers different types of possibilites and depending on your usecase might be a better choice, but as a start, ``Freestyle projects`` provides everything we need for the first simple job. Using the ``OK`` button will actually create the job. 
+As this will be our first job, the dashboard only contains the possibility to create a new job.  We will follow this suggestion. At first, we have to chose a name for our job and its type. In this case, we chose the name ``dymola_checkModel`` and the type ``Freestyle project``. Other project types offers different types of possibilites and depending on your usecase might be a better choice, but as a start, ``Freestyle project`` provides everything we need for the first simple job. Using the ``OK`` button will actually create the job. 
 ![](./images/job_enter_name.jpg)
 
 ## Configuration
