@@ -29,6 +29,8 @@ Here we just check the ``Add timestamps to the Console Output`` option.
 Using the dropdown-menu, we have the possibilities to add one (or more) build steps to our job. Here, we choose to a execute a python script as a batch command. Note, that the paths are relative to the jobs workspace, which is in general ``C:\Users\[Your Name]\.jenkins\workspace\[Your Job]``. The used file ``test_modelica_library.py`` is stored in the ``cim`` repository. Alternatively, we could have chosen a Python interpreter as a build step and include the content of the file ``test_modelica_library.py`` as executable python code. 
 ![](./images/job_config_build2.jpg)
 
+> Note: The script is only compatible with Python 3.x. Furthermore, it is mandatory to use Dymola 2017 FDI as in previous versions, the internal Dymola-Python interface did not support Python 3.x
+
 ### Post-build Actions
 Here, we could choose actions, that should be executed, after the build as been finished, e.g. sending a mail notification with results. For the moment, we skip this part and finish the configuration by saving our settings.
 
