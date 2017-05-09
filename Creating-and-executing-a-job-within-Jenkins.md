@@ -31,6 +31,8 @@ Using the dropdown-menu, we have the possibilities to add one (or more) build st
 
 > Note: The script is only compatible with Python 3.x. Furthermore, it is mandatory to use Dymola 2017 FDI as in previous versions, the internal Dymola-Python interface did not support Python 3.x
 
+> This script does more or less two things: First, it uses the `package.mo` files to sample all different model files. Next, the internal dymola `checkModel()` is applied to each sampled model. Furthermore, this script creates for each model a different test - even though each time the same test is executed (with different input). The purpose of this strategy is to ease the process of evaluating the test results. Finally, all results are written to an .xml file and stored in a folder `test-results`.
+
 ### Post-build Actions
 Here, we could choose actions, that should be executed, after the build as been finished, e.g. sending a mail notification with results. For the moment, we skip this part and finish the configuration by saving our settings.
 
