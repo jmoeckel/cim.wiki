@@ -2,22 +2,22 @@
 
 * download the latest version of Jenkins from [https://jenkins.io/](https://jenkins.io/). Use the 'LTS Release' option and download it as a ``.war`` file
 * open a command prompt and navigate to the location, where the file has been stored. Usually this would be ``C:\Users\[user]\Downloads``
-* start the installation with: ``java -jar jenkins.war`` 
+* Start the installation with: ``java -jar jenkins.war`` 
 ![command line](./images/instal_start_installation.jpg)
-* if successful, the finished installation process would look like this 
+* If successful, the finished installation process would look like this 
 ![command line](./images/instal_finished_installation.jpg)
 * open a browser of your choice and go to "localhost:8080". This will open the initial Jenkins view.[images/instal_jenkins_initial_view.jpg]
 * Jenkins requests an initial password. This has been generated during the initial process. Either go through the command prompt and look for the corresponding line or copy it from the file, which is mentioned. 
-* after the password has been verified, Jenkins wants to know, which set of plugins you want to install. You can choose between a predefined setting or make choices by your own. Chosen packages will be installed right away, so be sure to have a working internet connection. 
+* After the password has been verified, Jenkins wants to know, which set of plugins you want to install. You can choose between a predefined setting or make choices by your own. Chosen packages will be installed right away, so be sure to have a working internet connection. 
 ![](./images/instal_choosing_packages.jpg)
-* finally, you are requested to create an administrator.
+* Finally, you are requested to create an administrator.
 ![](./images/instal_create_admin.jpg)
-* after that - your are done and Jenkins will tell you so. Now, you can hit the button ``Start using Jenkins`` and will be forwarded to the main view of Jenkins. 
+* After that - you are done and Jenkins will tell you so. Now, you can hit the button ``Start using Jenkins`` and will be forwarded to the main view of Jenkins. 
 ![](./images/instal_jenkins_mainview.jpg)
 
 # Mandatory Settings
 
-Jenkins offers many many different settings. You should invest some time, to take a look around in order to get an idea of the possibilities. Given the purpose of this tutorial, we will only concentrate on settings, which are mandatory for us. Besides that, feel free to adapt Jenkins to your own purposes. 
+Jenkins offers many different settings. You should invest some time, to look around in order to get an idea of the possibilities. Given the purpose of this tutorial, we will only concentrate on settings, which are mandatory for us. Besides that, feel free to adapt Jenkins to your own purposes. 
 
 ## Jenkins as a Windows Service
 
@@ -26,12 +26,12 @@ At the moment, Jenkins must be restarted each time the host is restarted. In ord
 
 > Note: If your command prompt is still open, you should now see that the original Jenkins process has been terminated.[images/instal_closed_process]
 
-If you dont want to do so, Jenkins can be started manually. In order to so, go to Jenkins installation directory, open a command window and execute following line:
+If you don’t want to do so, Jenkins can be started manually. In order to so, go to Jenkins installation directory, open a command window and execute following line:
 ```` 
 jenkins.exe start
 ````
 
-To stop jenkins, just use:
+To stop Jenkins, just use:
 ````
 jenkins.exe stop
 ````
@@ -43,7 +43,7 @@ Here, you have the possibility to include several tools into Jenkins. Git is onl
 ![](./images/instal_global_tool2.jpg)
 
 ## Plugins 
-We have already told Jenkins to use some plugins during the installation process. But there are many more, and a lot of them are quite useful. 
+We have already told Jenkins to use some plugins during the installation process. However, there are many more, and a lot of them are quite useful. 
 
 Go to ``Manage Jenkins -> Manage Plugins`` and choose ``Available``. 
 ![](./images/instal_manage_plugins.jpg) 
@@ -65,4 +65,4 @@ Ok, so far we have installed Jenkins and did some basic configurations. This wil
 
 
 
-
+ 

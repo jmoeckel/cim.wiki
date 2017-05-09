@@ -6,7 +6,7 @@ Current Jenkins version at the time:
 On OS:
 * Windows 10
 
-For the modelica development:
+For the Modelica development:
 * Dymola 2017 FDI
 
 For scripting:
