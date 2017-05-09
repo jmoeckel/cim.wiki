@@ -1,1 +1,5 @@
 [Home](https://github.com/jmoeckel/cim/wiki)
+* [Tutorials setup](https://github.com/jmoeckel/cim/wiki/Setup)
+* [Installing Jenkins](https://github.com/jmoeckel/cim/wiki/Initial-steps-with-Jenkins)
+* [Creating a job](https://github.com/jmoeckel/cim/wiki/Creating-and-executing-a-job-within-Jenkins)
+* [Visualize results](https://github.com/jmoeckel/cim/wiki/Evaluating-test-results)
