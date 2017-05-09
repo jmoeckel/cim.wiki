@@ -21,11 +21,20 @@ Jenkins offers many many different settings. You should invest some time, to tak
 
 ## Jenkins as a Windows Service
 
-At the moment, Jenkins must be restarted each time the host is restarted. In order to skip this kind of annoying step, you could register Jenkins as a Windows Service. If you want to do so, you just have to go to 'Windows as a Service' in the 'Manage Jenkins' view. Perform the installation. You will need administrator access rights. After finishing, you will be requested to restart Jenkins.
+At the moment, Jenkins must be restarted each time the host is restarted. In order to skip this kind of annoying step, you could register Jenkins as a Windows Service. If you want to do so, you just have to go to `Windows as a Service` in the `Manage Jenkins` view. Perform the installation. You will need administrator access rights. After finishing, you will be requested to restart Jenkins.
 ![](./images/instal_jenkins_windows_as_a_service.jpg)
 
 > Note: If your command prompt is still open, you should now see that the original Jenkins process has been terminated.[images/instal_closed_process]
 
+If you dont want to do so, Jenkins can be started manually. In order to so, go to Jenkins installation directory, open a command window and execute following line:
+```` 
+jenkins.exe start
+````
+
+To stop jenkins, just use:
+````
+jenkins.exe stop
+````
 ## Git in Jenkins
 In order to use Jenkins for our git repositories, we have to set-up git within Jenkins. To do so, go to ``Manage Jenkins -> Global Tool Configuration``.
 ![](./images/instal_global_tool.jpg)

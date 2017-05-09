@@ -33,7 +33,7 @@ Using the dropdown-menu, we have the possibilities to add one (or more) build st
 Here, we could choose actions, that should be executed, after the build as been finished, e.g. sending a mail notification with results. For the moment, we skip this part and finish the configuration by saving our settings.
 
 ## Executing 
-After saving the configurations, Jenkins wil return to the dashboard. Now, if we do not want to wait till next morning, we can start our job manually with ``Build Now``. A small ``Build History`` will show up, where from now on, all recent builds will be listed. As our test library contains faulty models, the build will finish with a red ball - which indicates, that something did not work out. Note, that `red` not only indicates, that the job not succedded in terms, that your tests failed, but also when the job itself failed, say in this case, if the file has not been found.  
+After saving the configurations, Jenkins wil return to the dashboard of the job. Now, if we do not want to wait till next morning, we can start our job manually with ``Build Now``. A small ``Build History`` will show up, where from now on, all recent builds will be listed. As our test library contains faulty models, the build will finish with a red ball - which indicates, that something did not work out. Note, that `red` not only indicates, that the job not succedded in terms, that your tests failed, but also when the job itself failed, say in this case, if the file has not been found.  
 
 ![](./images/job_build.jpg)
 
